@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Souradipta Singha — E-Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-title">Souradipta Singha</div>
+        <div class="brand-sub">Researcher | Educator | Writer</div>
+      </div>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#qualifications">Qualifications</a>
+        <a href="#eligibility">Teaching Eligibility</a>
+        <a href="#research">Research & Writing</a>
+        <a href="#fieldwork">Field Research</a>
+        <a href="#conferences">Conferences</a>
+        <a href="#extras">Beyond Classroom</a>
+        <a class="btn" href="#contact">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Literature is not only what we study,<br/>it is how we learn to see the world.</h1>
+        <p class="hero-meta">
+          MA English, EFLU Hyderabad • UGC NET • GATE XH • WBSET
+        </p>
+
+        <div class="hero-badges">
+          <div class="badge">
+            <div class="badge-top">UGC NET</div>
+            <div class="badge-main">AIR 287</div>
+            <div class="badge-sub">Qualified</div>
+          </div>
+          <div class="badge">
+            <div class="badge-top">GATE XH</div>
+            <div class="badge-main">Rank 287</div>
+            <div class="badge-sub">Score 505</div>
+          </div>
+          <div class="badge">
+            <div class="badge-top">WBSET</div>
+            <div class="badge-main">Score 192</div>
+            <div class="badge-sub">Qualified</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Quick Snapshot</h3>
+        <ul class="clean-list">
+          <li><strong>Languages engaged:</strong> English & Bengali</li>
+          <li><strong>Research interests:</strong> Postcolonial & Gothic • Graphic narratives • ESL pedagogy</li>
+          <li><strong>Academic output:</strong> 2× UGC NET qualified • International papers presented</li>
+          <li><strong>E-Portfolio:</strong> 2026</li>
+        </ul>
+        <a class="btn wide" href="#about">Explore Portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="two-col">
+        <p>
+          I am a postgraduate student in English language and literature at the
+          <strong>English and Foreign Languages University (EFLU), Hyderabad</strong> —
+          one of India's premier institutions for language and literary studies.
+          My academic interests move across <strong>postcolonial and Gothic</strong> literary
+          studies, <strong>graphic narratives</strong>, and <strong>ESL pedagogy</strong>.
+          Beyond the seminar room, I write in both English and Bengali, present at conferences,
+          conduct field research, and stay equally at home on a quiz stage or at a singing performance.
+        </p>
+
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">
+            Literature is not only what we study, it is how we learn to see the world.
+          </div>
+          <div class="quote-by">— (Portfolio statement)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qualifications -->
+  <section id="qualifications" class="section alt">
+    <div class="container">
+      <h2>Academic Qualifications</h2>
+
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-year">2024 – Present</div>
+          <div class="t-body">
+            <strong>Master of Arts in English</strong><br/>
+            English and Foreign Languages University (EFLU), Hyderabad
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-year">2021 – 2024</div>
+          <div class="t-body">
+            <strong>BA Honours in English</strong><br/>
+            Mathabhanga College, Coochbehar Panchanan Barma University<br/>
+            CGPA 8.25, Grade A • Electives: Sociology & Political Science
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-year">2021</div>
+          <div class="t-body">
+            <strong>Higher Secondary (Class XII), WBCHSE</strong><br/>
+            Mathabhanga High School — 87.6% (Grade A+)
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-year">2019</div>
+          <div class="t-body">
+            <strong>Secondary (Class X), WBBSE</strong><br/>
+            Mathabhanga High School — 92.4% (Grade AA)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eligibility -->
+  <section id="eligibility" class="section">
+    <div class="container">
+      <h2>Teaching Eligibility</h2>
+
+      <div class="two-col">
+        <div>
+          <p>
+            Eligible for guest, contractual, and permanent faculty positions at Indian universities and colleges
+            under <strong>UGC norms</strong>.
+          </p>
+
+          <div class="grid-2">
+            <div class="stat">
+              <div class="stat-title">UGC NET — English Literature</div>
+              <div class="stat-value">Qualified twice</div>
+              <div class="stat-sub">98.25 percentile • 98.86 percentile</div>
+            </div>
+            <div class="stat">
+              <div class="stat-title">GATE XH — Humanities & Social Sciences</div>
+              <div class="stat-value">AIR 287</div>
+              <div class="stat-sub">Score 505 (March 2025)</div>
+            </div>
+            <div class="stat">
+              <div class="stat-title">WBSET — West Bengal State Eligibility Test</div>
+              <div class="stat-value">Qualified</div>
+              <div class="stat-sub">Score 192 (March 2026)</div>
+            </div>
+            <div class="stat">
+              <div class="stat-title">UGC Norms</div>
+              <div class="stat-value">Faculty Eligibility</div>
+              <div class="stat-sub">College teaching in West Bengal</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>Available for</h3>
+          <ul class="clean-list">
+            <li>Guest Faculty</li>
+            <li>Contractual Faculty</li>
+            <li>Permanent Faculty (UGC norms)</li>
+          </ul>
+          <a class="btn wide" href="#contact">Apply / Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Writing -->
+  <section id="research" class="section alt">
+    <div class="container">
+      <h2>Research and Writing</h2>
+
+      <div class="three-col">
+        <div class="panel">
+          <h3>Conference Papers</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>Fragmented Homelands</strong><br/>
+              Diaspora & Cultural Negotiation in Amitav Ghosh's Fiction<br/>
+              Jingshai National Conference, EFLU Shillong • May 2025
+            </li>
+            <li>
+              <strong>(Re)-examining</strong><br/>
+              Gender, Caste and Society in Thakumar Jhuli Stories Matter International Conference, BHU • Dec 2024
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Writing and Publications</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>Research paper</strong> on Masan painting<br/>
+              Produced during visual ethnography fieldwork at UoH (2025)
+            </li>
+            <li>
+              <strong>Bengali Journalism</strong><br/>
+              Occasional contributor to <em>Uttarbanga Sambad</em>
+            </li>
+            <li>
+              <strong>Short fiction</strong><br/>
+              Ambiguous, experience-inspired style • submitted to literary contests
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Core Themes</h3>
+          <div class="tag-wrap">
+            <span class="tag">Postcolonial</span>
+            <span class="tag">Gothic</span>
+            <span class="tag">Graphic narratives</span>
+            <span class="tag">ESL pedagogy</span>
+            <span class="tag">Visual ethnography</span>
+            <span class="tag">Cultural negotiation</span>
+          </div>
+          <p class="muted">
+            I connect literature, culture, and pedagogy through research-led writing and practice-informed teaching.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Field Research -->
+  <section id="fieldwork" class="section">
+    <div class="container">
+      <h2>Field Research — University of Hyderabad</h2>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Centre for Study of Social Exclusion (CFSR) & Centre for Folk Culture Studies (CFCS)</h3>
+          <p class="muted"><strong>June – August 2025</strong></p>
+          <ul class="clean-list">
+            <li><strong>Visual Ethnography:</strong> trained in visual ethnographic methods—observed, documented, and interpreted material culture and folk performance.</li>
+            <li><strong>Ethnographic Interview:</strong> in-depth interview with an eminent Bhawaiya folk artist; oral history techniques and interpretive listening.</li>
+            <li><strong>Independent Research:</strong> authored an original paper on Masan painting—from fieldwork through argument.</li>
+          </ul>
+        </div>
+
+        <div class="panel info-card">
+          <h3>Certificate</h3>
+          <p><strong>Certificate of Internship Completion</strong></p>
+          <p class="muted">University of Hyderabad • 2025</p>
+
+          <div class="divider"></div>
+
+          <p class="muted">
+            If you want, I can also add a dedicated downloadable section for this paper/case study.
+          </p>
+
+          <a class="btn wide" href="#contact">Discuss Research</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conferences Attended -->
+  <section id="conferences" class="section alt">
+    <div class="container">
+      <h2>Scholarly Engagement — Conferences Attended</h2>
+
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-year">Feb 12–14, 2025</div>
+          <div class="t-body">
+            <strong>International Conference on Graphic Narratives & Comics as World Literature Phenomena</strong><br/>
+            Dept. of Indian & World Literatures, EFLU<br/>
+            <span class="muted">Themes:</span> Superhero comics • history/memory • digital narratives • world literature<br/>
+            <span class="muted">Role/Recognition:</span> Conference Volunteer
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-year">Aug 28–30, 2024</div>
+          <div class="t-body">
+            <strong>Whither Integrative Humanities? Paths and Challenges</strong><br/>
+            Dept. of English Literature, EFLU<br/>
+            <span class="muted">Themes:</span> Posthumanism • eco-feminism • comparative relativisms • interdisciplinary humanities
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-year">EFLU</div>
+          <div class="t-body">
+            <span class="muted">Additional recognition:</span> Conference Volunteer Certificate of Appreciation
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beyond Classroom -->
+  <section id="extras" class="section">
+    <div class="container">
+      <h2>Beyond the Classroom</h2>
+
+      <div class="two-col">
+        <div class="panel">
+          <p class="muted">
+            A complete person brings more to teaching than discipline expertise alone.
+          </p>
+
+          <div class="stack">
+            <div class="stack-item">
+              <h3>Singing</h3>
+              <p>
+                Active singer with a background in classical and folk traditions—performing at departmental and institutional cultural events at EFLU.
+              </p>
+            </div>
+
+            <div class="stack-item">
+              <h3>Quizzing</h3>
+              <p>
+                1st in Quiz competition and trophy winner — <strong>Dastan '26</strong>, EFLU.
+              </p>
+            </div>
+
+            <div class="stack-item">
+              <h3>Cultural Activity</h3>
+              <p>
+                Award recipient at <strong>Franco Fête 2026</strong>, EFLU — the Franco-Indian Cultural Festival.
+              </p>
+            </div>
+
+            <div class="stack-item">
+              <h3>Creative Writing</h3>
+              <p>
+                Author of short fiction in an ambiguous, experience-inspired style; writes in English and Bengali—
+                contributed articles to <em>Uttarbanga Sambad</em> and submitted works to literary contests.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="quote-card large">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">
+            The best teachers are those who show you where to look but don’t tell you what to see.
+          </div>
+          <div class="quote-by">— Alexandra K. Trenfor</div>
+
+          <div class="divider"></div>
+
+          <div class="muted">
+            Thanks for visiting my portfolio. I welcome any opportunity to contribute to your department's academic and cultural life.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2>Get in Touch</h2>
+
+      <div class="contact-grid">
+        <div class="panel">
+          <h3>Contact</h3>
+          <ul class="clean-list">
+            <li><strong>Phone:</strong> +91 7477732066</li>
+            <li><strong>Email:</strong> singhasouradipta2017@gmail.com</li>
+            <li><strong>LinkedIn:</strong> linkedin.com/in/souradipta-singha-137636221</li>
+          </ul>
+        </div>
+
+        <div class="panel info-card">
+          <h3>Portfolio Footer</h3>
+          <p><strong>MA English | EFLU, Hyderabad | 2026</strong></p>
+          <p class="muted">Souradipta Singha | E-Portfolio 2026</p>
+
+          <div class="divider"></div>
+
+          <form id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required/>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" required/>
+
+            <label for="msg">Message</label>
+            <textarea id="msg" rows="4" placeholder="Write your message..." required></textarea>
+
+            <button class="btn wide" type="submit">Send Message</button>
+            <p class="muted" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Souradipta Singha — E-Portfolio</span>
+      <span class="muted">Built from the provided PPT content</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+:root{
+  --bg:#0b1020;
+  --card:#111a35;
+  --text:#eaf0ff;
+  --muted:#b8c2e6;
+  --accent:#7c5cff;
+  --accent2:#22c55e;
+  --border:rgba(255,255,255,.12);
+}
+
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:linear-gradient(180deg,var(--bg),#070a14); color:var(--text); }
+a{ color:inherit; text-decoration:none; }
+.container{ width:min(1100px, 92vw); margin:0 auto; }
+
+.site-header{
+  position:sticky; top:0; z-index:50;
+  backdrop-filter: blur(10px);
+  background: rgba(11,16,32,.75);
+  border-bottom:1px solid var(--border);
+}
+.header-inner{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+.brand-title{ font-weight:800; letter-spacing:.2px; }
+.brand-sub{ color:var(--muted); font-size:13px; margin-top:2px; }
+
+.nav{ display:flex; gap:14px; align-items:center; flex-wrap:wrap; justify-content:flex-end; }
+.nav a{ color:var(--muted); font-size:14px; padding:8px 10px; border-radius:10px; border:1px solid transparent; }
+.nav a:hover{ color:var(--text); border-color:var(--border); background:rgba(255,255,255,.03); }
+.btn{
+  background: rgba(124,92,255,.18);
+  border:1px solid rgba(124,92,255,.45);
+  padding:9px 12px;
+  border-radius:12px;
+  color:var(--text);
+}
+.btn:hover{ background: rgba(124,92,255,.28); }
+.btn.wide{ display:inline-block; width:100%; text-align:center; }
+
+.hero{ padding:48px 0 18px; }
+.hero-grid{ display:grid; grid-template-columns: 1.4fr .9fr; gap:18px; align-items:start; }
+@media (max-width: 900px){
+  .hero-grid{ grid-template-columns:1fr; }
+  .nav{ display:none; }
+}
+.hero-text h1{ margin:0; font-size: clamp(24px, 3vw, 40px); line-height:1.15; }
+.hero-meta{ margin-top:12px; color:var(--muted); }
+
+.hero-badges{ margin-top:18px; display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; }
+@media (max-width: 900px){ .hero-badges{ grid-template-columns:1fr; } }
+
+.badge{
+  padding:14px;
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  border-radius:16px;
+}
+.badge-top{ color:var(--muted); font-size:13px; }
+.badge-main{ font-weight:800; margin-top:6px; }
+.badge-sub{ color:var(--muted); font-size:13px; margin-top:4px; }
+
+.hero-card{
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  border-radius:18px;
+  padding:18px;
+}
+.hero-card h3{ margin:0 0 10px; }
+.clean-list{ list-style:none; padding:0; margin:0; }
+.clean-list li{ padding:10px 0; border-bottom:1px dashed rgba(255,255,255,.08); }
+.clean-list li:last-child{ border-bottom:none; }
+.muted{ color:var(--muted); }
+.divider{ height:1px; background:var(--border); margin:14px 0; }
+
+.section{ padding:48px 0; }
+.section.alt{ background: rgba(255,255,255,.02); border-top:1px solid rgba(255,255,255,.06); border-bottom:1px solid rgba(255,255,255,.06); }
+.section h2{ margin:0 0 18px; font-size: clamp(20px, 2.2vw, 30px); }
+
+.two-col{ display:grid; grid-template-columns: 1.2fr .8fr; gap:18px; align-items:start; }
+@media (max-width: 900px){ .two-col{ grid-template-columns:1fr; } }
+.three-col{ display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; }
+@media (max-width: 1000px){ .three-col{ grid-template-columns:1fr; } }
+
+.panel{
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  border-radius:18px;
+  padding:18px;
+}
+.info-card{
+  border:1px solid rgba(34,197,94,.28);
+  background: linear-gradient(180deg, rgba(34,197,94,.12), rgba(255,255,255,.02));
+}
+
+.grid-2{ display:grid; grid-template-columns: repeat(2,1fr); gap:12px; margin-top:14px; }
+@media (max-width: 900px){ .grid-2{ grid-template-columns:1fr; } }
+
+.stat{ padding:14px; border:1px solid rgba(255,255,255,.10); background: rgba(255,255,255,.02); border-radius:16px; }
+.stat-title{ color:var(--muted); font-size:13px; }
+.stat-value{ font-weight:800; margin-top:6px; }
+.stat-sub{ color:var(--muted); font-size:13px; margin-top:4px; }
+
+.quote-card{
+  border:1px solid rgba(124,92,255,.35);
+  background: linear-gradient(180deg, rgba(124,92,255,.18), rgba(255,255,255,.02));
+  border-radius:18px;
+  padding:18px;
+}
+.quote-card.large{ padding:22px; }
+.quote-mark{ font-size:46px; line-height:1; color:rgba(124,92,255,.9); font-weight:900; }
+.quote-text{ margin-top:6px; font-weight:700; }
+.quote-by{ margin-top:10px; color:var(--muted); font-size:13px; }
+
+.timeline{ display:flex; flex-direction:column; gap:12px; }
+.t-item{
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  border-radius:18px;
+  padding:16px;
+  display:flex; gap:14px; align-items:flex-start;
+}
+.t-year{ min-width:170px; color:var(--accent2); font-weight:800; }
+.t-body strong{ font-weight:900; }
+.t-body{ flex:1; }
+
+.tag-wrap{ display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+.tag{ padding:8px 10px; border-radius:999px; border:1px solid rgba(124,92,255,.35); background: rgba(124,92,255,.12); font-size:13px; color:var(--text); }
+
+.stack{ display:flex; flex-direction:column; gap:16px; }
+.stack-item h3{ margin:0 0 6px; }
+
+.contact-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+@media (max-width: 900px){ .contact-grid{ grid-template-columns:1fr; } }
+
+form{ display:flex; flex-direction:column; gap:10px; }
+label{ font-size:13px; color:var(--muted); }
+input,textarea{
+  padding:12px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.14);
+  background: rgba(0,0,0,.18);
+  color:var(--text);
+  outline:none;
+}
+input:focus,textarea:focus{ border-color: rgba(124,92,255,.7); }
+
+.site-footer{ border-top:1px solid var(--border); padding:18px 0; color:var(--muted); }
+.footer-inner{ display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+// Simple front-end only form behavior (no backend).
+const form = document.getElementById('contactForm');
+const note = document.getElementById('formNote');
+
+if (form) {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    note.textContent = "Thanks! This demo form doesn't send emails yet. You can add a backend or mailto integration.";
+  });
